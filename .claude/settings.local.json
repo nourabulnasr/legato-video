@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\references\\\\character-sheets\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\references\\\\locations\")",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\keyframes\")",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\videos\")",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\docs\")",
+      "Bash(Write-Host \"Folders created.\")",
+      "PowerShell(Set-Location \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\"; Get-ChildItem -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object FullName; Write-Host \"\"; git log --oneline -3)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\" -Recurse | ForEach-Object { $_.FullName })",
+      "Bash(higgsfield account *)",
+      "Bash(higgsfield model *)",
+      "Bash(python3 -c \"import sys,json; models=json.load\\(sys.stdin\\); [print\\(m.get\\('id',''\\), m.get\\('name',''\\)\\) for m in models if 'nano' in m.get\\('id',''\\).lower\\(\\) or 'banana' in m.get\\('id',''\\).lower\\(\\) or 'nano' in m.get\\('name',''\\).lower\\(\\)]\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(p\\) for p in d.get\\('params',{}\\).keys\\(\\)]\")",
+      "Read(//mnt/c/Users/Aly ahmed/**)",
+      "Bash(higgsfield generate *)",
+      "Bash(curl -s \"https://d8j0ntlcm91z4.cloudfront.net/user_3A85PAFbMB2Q0BCMMhLAB8b5Ssz/hf_20260512_194843_dfe5276c-72d8-48b0-a16a-82cbb01d4504.png\" -o \"/mnt/c/Users/Aly ahmed/legato-video-agent/keyframes/scene-1-cairo-aerial-keyframe.png\")",
+      "PowerShell(Invoke-WebRequest -Uri \"https://d8j0ntlcm91z4.cloudfront.net/user_3A85PAFbMB2Q0BCMMhLAB8b5Ssz/hf_20260512_194843_dfe5276c-72d8-48b0-a16a-82cbb01d4504.png\" -OutFile \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\keyframes\\\\scene-1-cairo-aerial-keyframe.png\"; $f = Get-Item \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\keyframes\\\\scene-1-cairo-aerial-keyframe.png\"; Write-Host \"Saved: $\\($f.FullName\\) \\($\\([math]::Round\\($f.Length/1MB, 2\\)\\) MB\\)\")",
+      "PowerShell(Invoke-WebRequest -Uri \"https://d8j0ntlcm91z4.cloudfront.net/user_3A85PAFbMB2Q0BCMMhLAB8b5Ssz/hf_20260512_201416_d044910e-0992-4f3e-8fe9-ef045fae9e5c.png\" -OutFile \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\keyframes\\\\scene-1-cairo-aerial-keyframe-v2.png\"; $f = Get-Item \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\keyframes\\\\scene-1-cairo-aerial-keyframe-v2.png\"; Write-Host \"Saved: $\\($f.FullName\\) \\($\\([math]::Round\\($f.Length/1MB, 2\\)\\) MB\\)\")",
+      "PowerShell(Invoke-WebRequest -Uri \"https://d8j0ntlcm91z4.cloudfront.net/user_3A85PAFbMB2Q0BCMMhLAB8b5Ssz/hf_20260512_202003_0ebc78a5-696b-4151-98b2-060393d14d61.mp4\" -OutFile \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\videos\\\\scene-1-the-law-wakes-up.mp4\"; $f = Get-Item \"C:\\\\Users\\\\Aly ahmed\\\\legato-video-agent\\\\videos\\\\scene-1-the-law-wakes-up.mp4\"; Write-Host \"Saved: $\\($f.FullName\\) \\($\\([math]::Round\\($f.Length/1MB, 2\\)\\) MB\\)\")"
+    ]
+  }
+}
