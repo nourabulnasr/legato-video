@@ -1,0 +1,13 @@
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+.env
+.DS_Store
+Thumbs.db
